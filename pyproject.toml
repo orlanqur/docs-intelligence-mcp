@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docs-intelligence-mcp"
+version = "0.1.0"
+description = "Document intelligence MCP server — semantic search, entity extraction, and knowledge graph for research/SEO/docs folders"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+docs-intel = "docs_intel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
